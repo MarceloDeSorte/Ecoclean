@@ -143,11 +143,6 @@ function App() {
             <h3>Saneamento Ambiental</h3>
             <p>Tratamento de efluentes, monitoramento da qualidade do solo e da água, além de soluções técnicas para preservação de ecossistemas.</p>
           </div>
-
-          </section>
-          
-            
-          </div>
         </div>
       </section>
 
@@ -163,8 +158,8 @@ function App() {
                 <img src={marceloImg} alt="Marcelo De Sorte" className="team-photo" />
               </div>
               <h3>Marcelo De Sorte</h3>
-              <span className="team-role">Financeiro</span>
-              <p>Responsável por assegurar a eficiência dos recursos, controle de custos operacionais e viabilidade econômica dos projetos socioambientais da empresa.</p>
+              <span className="team-role">Fundador & Diretor Geral</span>
+              <p>Especialista em Gestão Ambiental e Saneamento Básico, com foco em soluções eficientes para a preservação do ecossistema.</p>
             </div>
           </div>
         </div>
@@ -227,7 +222,7 @@ function App() {
               <li><a href="#inicio">Início</a></li>
               <li><a href="#sobre">Sobre Nossos Serviços</a></li>
               <li><a href="#visao">Visão & Missão</a></li>
-              
+              <li><a href="#servicos">Soluções Ambientais</a></li>
               <li><a href="#equipe">Equipe</a></li>
             </ul>
           </div>
@@ -236,7 +231,6 @@ function App() {
             <h4>Atuação</h4>
             <p>Gestão Integrada de Resíduos</p>
             <p>Tratamento de Efluentes & Água</p>
-           
           </div>
         </div>
 
