@@ -144,7 +144,7 @@ function App() {
             <p>Tratamento de efluentes, monitoramento da qualidade do solo e da água, além de soluções técnicas para preservação de ecossistemas.</p>
           </div>
 
-          
+          </section>
           
             
           </div>
