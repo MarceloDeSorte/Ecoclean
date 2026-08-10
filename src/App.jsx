@@ -158,8 +158,8 @@ function App() {
                 <img src={marceloImg} alt="Marcelo De Sorte" className="team-photo" />
               </div>
               <h3>Marcelo De Sorte</h3>
-              <span className="team-role">Fundador & Diretor Geral</span>
-              <p>Especialista em Gestão Ambiental e Saneamento Básico, com foco em soluções eficientes para a preservação do ecossistema.</p>
+              <span className="team-role">Financeiro Geral</span>
+              <p>Responsável por assegurar a alocação eficiente dos recursos, controle de custos operacionais e viabilidade econômica dos projetos socioambientais e de saneamento da empresa.</p>
             </div>
           </div>
         </div>
@@ -213,7 +213,7 @@ function App() {
               <img src={logo} alt="Ecoclean Logo" className="logo-img" />
               <span className="brand-title text-white">ECOCLEAN</span>
             </div>
-            <p className="footer-desc">Soluções integradas em saneamento e gestão de resíduos sólidos para um desenvolvimento sustentável.</p>
+            <p className="footer-desc">Por um ambiente limpo e saudável.</p>
           </div>
 
           <div className="footer-col">
