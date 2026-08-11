@@ -7,8 +7,8 @@
   --bg-dark: #0d1f14;
   --text-dark: #2c3e50;
   --text-light: #555555;
-  --ocean-blue: #0077be; /* Azul Oceano */
-  --ocean-blue-hover: #005a92;
+  --ocean-blue: #0077be; /* Azul Oceano para detalhes/hover */
+  --header-blue-dark: #111c24; /* Azul escuro bem discreto e pouco visível */
 }
 
 * {
@@ -55,7 +55,7 @@ h2 {
   color: #ffffff;
 }
 
-/* 1. HEADER - Na mesma cor do Footer (#1b5e20 / var(--bg-dark)) */
+/* 1. HEADER - Azul escuro discreto / pouco visível */
 header,
 .header,
 .navbar,
@@ -67,10 +67,10 @@ nav {
   justify-content: space-between;
   align-items: center;
   padding: 0.8rem 2rem;
-  background-color: #1b5e20 !important;
+  background-color: var(--header-blue-dark) !important;
   color: white;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .logo-container {
@@ -101,17 +101,17 @@ nav {
 .header nav a,
 .nav-menu a,
 header a {
-  color: white !important;
+  color: #e2e8f0 !important;
   margin-left: 1rem;
   text-decoration: none;
-  font-weight: bold;
+  font-weight: 600;
   transition: color 0.3s;
 }
 
 .header nav a:hover,
 .nav-menu a:hover,
 header a:hover {
-  color: var(--ocean-blue) !important; /* Detalhe azul oceano ao passar o mouse */
+  color: var(--ocean-blue) !important; /* Detalhe azul oceano no hover */
 }
 
 .mobile-toggle {
@@ -136,7 +136,7 @@ header a:hover {
   margin: 0 auto;
 }
 
-/* 2. BADGE "Sustentabilidade & Saneamento" - Azul Oceano */
+/* BADGE "Sustentabilidade & Saneamento" */
 .badge {
   background-color: var(--ocean-blue) !important;
   color: #ffffff !important;
@@ -167,7 +167,7 @@ header a:hover {
   justify-content: center;
 }
 
-/* 3. BOTÕES COM DETALHES EM AZUL OCEANO */
+/* BOTÕES COM DETALHES EM AZUL OCEANO */
 .btn-primary {
   background-color: var(--accent);
   color: var(--bg-dark);
@@ -299,7 +299,7 @@ header a:hover {
 /* RODAPÉ / FOOTER */
 footer,
 .footer {
-  background-color: #1b5e20 !important;
+  background-color: var(--bg-dark) !important;
   color: white;
   text-align: center;
   padding: 1.5rem;
