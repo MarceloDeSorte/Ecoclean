@@ -7,8 +7,8 @@
   --bg-dark: #0d1f14;
   --text-dark: #2c3e50;
   --text-light: #555555;
-  --ocean-blue: #0077be; /* Azul Oceano para destaques/hover */
-  --cyan-soft-dark: #102229; /* Azul ciano discreto e pouco visível */
+  --cyan-badge: #0077be; /* Azul Ciano da Badge e do Header */
+  --ocean-blue-hover: #005a92;
 }
 
 * {
@@ -55,7 +55,7 @@ h2 {
   color: #ffffff;
 }
 
-/* 1. HEADER / NAVBAR - Fundo Azul Ciano suave */
+/* 1. HEADER / NAVBAR - Cor igual à Badge, sem retângulo/sombra */
 header,
 .header,
 .navbar,
@@ -67,10 +67,12 @@ nav {
   justify-content: space-between;
   align-items: center;
   padding: 0.8rem 2rem;
-  background-color: #005f73 !important; /* Azul Ciano Escuro / Petróleo */
-  color: white;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  background-color: var(--cyan-badge) !important;
+  color: #ffffff;
+  box-shadow: none !important;
+  border: none !important;
 }
+
 .logo-container {
   display: flex;
   align-items: center;
@@ -96,20 +98,27 @@ nav {
   gap: 1.5rem;
 }
 
+/* Links do Header: Cor principal BRANCA, passa a VERDE (#81c784) ao passar o mouse ou clicar */
 .header nav a,
 .nav-menu a,
 header a {
-  color: #e0f2f1 !important;
+  color: #ffffff !important;
   margin-left: 1rem;
   text-decoration: none;
   font-weight: 600;
-  transition: color 0.3s;
+  transition: color 0.3s ease;
 }
 
 .header nav a:hover,
+.header nav a:active,
+.header nav a:focus,
 .nav-menu a:hover,
-header a:hover {
-  color: #80deea !important; /* Destaque ciano claro no hover */
+.nav-menu a:active,
+.nav-menu a:focus,
+header a:hover,
+header a:active,
+header a:focus {
+  color: var(--accent) !important; /* Verde no hover/click */
 }
 
 .mobile-toggle {
@@ -137,7 +146,7 @@ header a:hover {
 
 /* BADGE "Sustentabilidade & Saneamento" */
 .badge {
-  background-color: var(--ocean-blue) !important;
+  background-color: var(--cyan-badge) !important;
   color: #ffffff !important;
   padding: 0.4rem 1rem;
   border-radius: 20px;
@@ -166,7 +175,7 @@ header a:hover {
   justify-content: center;
 }
 
-/* BOTÕES COM DETALHES EM AZUL OCEANO */
+/* BOTÕES */
 .btn-primary {
   background-color: var(--accent);
   color: var(--bg-dark);
@@ -180,9 +189,9 @@ header a:hover {
 }
 
 .btn-primary:hover {
-  background-color: var(--ocean-blue) !important;
+  background-color: var(--cyan-badge) !important;
   color: #ffffff !important;
-  border-color: var(--ocean-blue) !important;
+  border-color: var(--cyan-badge) !important;
   transform: translateY(-2px);
   box-shadow: 0 4px 12px rgba(0, 119, 190, 0.4);
 }
@@ -199,7 +208,7 @@ header a:hover {
 
 .btn-secondary:hover {
   background-color: rgba(0, 119, 190, 0.2) !important;
-  border-color: var(--ocean-blue) !important;
+  border-color: var(--cyan-badge) !important;
   color: #ffffff !important;
 }
 
@@ -224,7 +233,7 @@ header a:hover {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
-  border-left: 5px solid var(--ocean-blue);
+  border-left: 5px solid var(--cyan-badge);
 }
 
 .stat-item h3 {
@@ -255,11 +264,11 @@ header a:hover {
 
 .info-card:hover, .service-card:hover {
   transform: translateY(-4px);
-  border-color: var(--ocean-blue);
+  border-color: var(--cyan-badge);
 }
 
 .icon-wrapper, .service-icon-box {
-  color: var(--ocean-blue);
+  color: var(--cyan-badge);
   margin-bottom: 1rem;
   display: inline-block;
 }
@@ -292,7 +301,7 @@ header a:hover {
   height: 120px;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid var(--ocean-blue);
+  border: 3px solid var(--cyan-badge);
 }
 
 /* RODAPÉ / FOOTER */
@@ -303,7 +312,7 @@ footer,
   text-align: center;
   padding: 1.5rem;
   margin-top: 2rem;
-  border-top: 3px solid var(--ocean-blue);
+  border-top: 3px solid var(--cyan-badge);
 }
 
 .footer-content {
@@ -334,15 +343,22 @@ footer,
   margin-bottom: 0.6rem;
 }
 
-.footer-links a {
-  color: #a0b2a6;
+/* Links do Footer: Cor principal BRANCA, passa a AZUL (#0077be) ao passar o mouse ou clicar */
+footer .footer-links a,
+.footer .footer-links a {
+  color: #ffffff !important;
   text-decoration: none;
   font-size: 0.9rem;
-  transition: color 0.3s;
+  transition: color 0.3s ease;
 }
 
-.footer-links a:hover {
-  color: var(--ocean-blue);
+footer .footer-links a:hover,
+footer .footer-links a:active,
+footer .footer-links a:focus,
+.footer .footer-links a:hover,
+.footer .footer-links a:active,
+.footer .footer-links a:focus {
+  color: var(--cyan-badge) !important; /* Azul no hover/click */
 }
 
 .footer-bottom {
@@ -363,7 +379,7 @@ footer,
     display: block;
   }
 
-  /* Força o menu a ficar ESCONDIDO por padrão no celular */
+  /* Oculta o menu por padrão no dispositivo móvel */
   .nav-menu,
   header nav {
     display: none !important;
@@ -371,7 +387,7 @@ footer,
     top: 100%;
     left: 0;
     right: 0;
-    background-color: var(--cyan-soft-dark) !important;
+    background-color: var(--cyan-badge) !important;
     flex-direction: column;
     padding: 1.5rem;
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
@@ -383,7 +399,7 @@ footer,
     display: block;
   }
 
-  /* Só exibe o menu quando tiver a classe active */
+  /* Exibe o menu somente quando estiver com a classe active */
   .nav-menu.active,
   header nav.active {
     display: flex !important;
