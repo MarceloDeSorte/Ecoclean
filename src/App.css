@@ -1,30 +1,271 @@
+:root {
+  --primary: #1e5e2f;
+  --primary-light: #2e7d32;
+  --secondary: #00695c;
+  --accent: #81c784;
+  --bg-light: #f4f8f5;
+  --bg-dark: #0d1f14;
+  --text-dark: #2c3e50;
+  --text-light: #555555;
+  --ocean-blue: #0077be; /* Azul Oceano */
+  --ocean-blue-hover: #005a92;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: var(--text-dark);
+  line-height: 1.6;
+  background-color: #ffffff;
+}
+
 .portfolio {
   font-family: Arial, sans-serif;
   color: #333;
 }
 
-.header {
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.section {
+  padding: 5rem 1.5rem;
+}
+
+.text-center { text-align: center; }
+.bg-light { background-color: var(--bg-light); }
+.bg-dark { background-color: var(--bg-dark); }
+.text-white { color: #ffffff !important; }
+
+h2 {
+  font-size: 2.2rem;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.text-white h2 {
+  color: #ffffff;
+}
+
+/* 1. HEADER - Na mesma cor do Footer (#1b5e20 / var(--bg-dark)) */
+header,
+.header,
+.navbar,
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1rem 2rem;
-  background-color: #2e7d32;
+  padding: 0.8rem 2rem;
+  background-color: #1b5e20 !important;
   color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-.header nav a {
-  color: white;
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.logo-img {
+  height: 42px;
+  width: auto;
+  border-radius: 6px;
+  object-fit: contain;
+}
+
+.brand-title {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #ffffff !important;
+  letter-spacing: 1px;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.header nav a,
+.nav-menu a,
+header a {
+  color: white !important;
   margin-left: 1rem;
   text-decoration: none;
   font-weight: bold;
+  transition: color 0.3s;
 }
 
-.hero {
-  background-color: #f4f4f4;
-  padding: 3rem 1rem;
+.header nav a:hover,
+.nav-menu a:hover,
+header a:hover {
+  color: var(--ocean-blue) !important; /* Detalhe azul oceano ao passar o mouse */
+}
+
+.mobile-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #ffffff !important;
+  cursor: pointer;
+}
+
+/* HERO SECTION */
+.hero,
+.hero-section {
+  background: linear-gradient(135deg, #1e5e2f 0%, #004d40 100%);
+  color: #ffffff;
+  padding: 6rem 1.5rem;
   text-align: center;
 }
 
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* 2. BADGE "Sustentabilidade & Saneamento" - Azul Oceano */
+.badge {
+  background-color: var(--ocean-blue) !important;
+  color: #ffffff !important;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 2px 8px rgba(0, 119, 190, 0.3);
+}
+
+.hero-section h1 {
+  font-size: 2.6rem;
+  line-height: 1.25;
+  margin-bottom: 1.2rem;
+}
+
+.hero-section p {
+  font-size: 1.15rem;
+  opacity: 0.9;
+  margin-bottom: 2rem;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+/* 3. BOTÕES COM DETALHES EM AZUL OCEANO */
+.btn-primary {
+  background-color: var(--accent);
+  color: var(--bg-dark);
+  padding: 0.8rem 1.8rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--ocean-blue) !important;
+  color: #ffffff !important;
+  border-color: var(--ocean-blue) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 119, 190, 0.4);
+}
+
+.btn-secondary {
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  padding: 0.8rem 1.8rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: rgba(0, 119, 190, 0.2) !important;
+  border-color: var(--ocean-blue) !important;
+  color: #ffffff !important;
+}
+
+/* GRID & CARDS */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.lead {
+  font-size: 1.15rem;
+  color: var(--primary-light);
+  margin-bottom: 1rem;
+}
+
+.stats-card {
+  background: var(--bg-light);
+  padding: 2rem;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  border-left: 5px solid var(--ocean-blue);
+}
+
+.stat-item h3 {
+  font-size: 2.2rem;
+  color: var(--primary);
+}
+
+.stat-item p {
+  color: var(--text-light);
+  font-weight: 600;
+}
+
+.cards-grid3, .services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+
+.info-card, .service-card {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border: 1px solid #eef2f0;
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+.info-card:hover, .service-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--ocean-blue);
+}
+
+.icon-wrapper, .service-icon-box {
+  color: var(--ocean-blue);
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+/* EQUIPE */
 .equipe-secao {
   padding: 3rem 1rem;
   text-align: center;
@@ -46,18 +287,76 @@
   box-shadow: 0 4px 6px rgba(0,0,0,0.1);
 }
 
-.foto-perfil {
+.foto-perfil,
+.avatar-frame {
   width: 120px;
   height: 120px;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid #2e7d32;
+  border: 3px solid var(--ocean-blue);
 }
 
+/* RODAPÉ / FOOTER */
+footer,
 .footer {
-  background-color: #1b5e20;
+  background-color: #1b5e20 !important;
   color: white;
   text-align: center;
   padding: 1.5rem;
   margin-top: 2rem;
+  border-top: 3px solid var(--ocean-blue);
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+  text-align: left;
+}
+
+.footer-desc {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.footer-col h4 {
+  color: #ffffff;
+  margin-bottom: 1.2rem;
+  font-size: 1.1rem;
+}
+
+.footer-links {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 0.6rem;
+}
+
+.footer-links a {
+  color: #a0b2a6;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: var(--ocean-blue);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.85rem;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .grid-2, .footer-content, .equipe-grid {
+    flex-direction: column;
+    grid-template-columns: 1fr;
+  }
 }
