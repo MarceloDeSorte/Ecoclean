@@ -7,7 +7,7 @@
   --bg-dark: #0d1f14;
   --text-dark: #2c3e50;
   --text-light: #555555;
-  --blue-main: #0d6efd; /* Azul principal */
+  --blue-main: #1e40af; /* Tom de azul suave/corporativo */
 }
 
 * {
@@ -49,7 +49,7 @@ h2 {
   color: #ffffff;
 }
 
-/* 1. HEADER (Menu Superior) - Forçado para Azul */
+/* 1. HEADER (Menu Superior) */
 header,
 .header,
 .navbar,
@@ -102,7 +102,7 @@ header a,
 .nav-menu a:hover,
 header a:hover,
 .navbar a:hover {
-  color: #d0e2ff !important;
+  color: #bfdbfe !important;
 }
 
 .mobile-toggle {
@@ -126,7 +126,7 @@ header a:hover,
   margin: 0 auto;
 }
 
-/* 2. BADGE "Sustentabilidade & Saneamento" - Fundo Azul */
+/* 2. BADGE "Sustentabilidade & Saneamento" */
 .badge {
   background-color: var(--blue-main) !important;
   color: #ffffff !important;
@@ -156,7 +156,7 @@ header a:hover,
   justify-content: center;
 }
 
-/* 3. BOTÃO "Nossos Serviços" - Azul ao passar o mouse */
+/* 3. BOTÃO "Nossos Serviços" HOVER */
 .btn-primary {
   background-color: var(--accent);
   color: var(--bg-dark);
