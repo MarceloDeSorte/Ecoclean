@@ -158,7 +158,7 @@ function App() {
                 <img src={marceloImg} alt="Marcelo De Sorte" className="team-photo" />
               </div>
               <h3>Marcelo De Sorte</h3>
-              <span className="team-role">Financeiro Geral</span>
+              <span className="team-role">Financeiro</span>
               <p>Responsável por assegurar a alocação eficiente dos recursos, controle de custos operacionais e viabilidade econômica dos projetos socioambientais e de saneamento da empresa.</p>
             </div>
           </div>
@@ -177,7 +177,7 @@ function App() {
                   <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                   <circle cx="12" cy="10" r="3"></circle>
                 </svg>
-                <span>Cabo Delgado, Moçambique</span>
+                <span>Pemba- Zona da ANE</span>
               </li>
               <li>
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -190,7 +190,7 @@ function App() {
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
                 </svg>
-                <span>+258 800 000 000</span>
+                <span>+258 843482714</span>
               </li>
             </ul>
           </div>
@@ -213,7 +213,9 @@ function App() {
               <img src={logo} alt="Ecoclean Logo" className="logo-img" />
               <span className="brand-title text-white">ECOCLEAN</span>
             </div>
-            <p className="footer-desc">Por um ambiente limpo e saudável.</p>
+            <p className="footer-desc">"Por um ambiente limpo e saudável."
+
+Na Ecoclean, acreditamos que o futuro das nossas cidades e comunidades depende das escolhas que fazemos hoje.</p>
           </div>
 
           <div className="footer-col">
@@ -235,7 +237,7 @@ function App() {
         </div>
 
         <div className="footer-bottom">
-          <p>&copy; {new Date().getFullYear()} Ecoclean - Gestão de Resíduos Sólidos e Saneamento. Todos os direitos reservados.</p>
+          <p>&copy; {new Date().getFullYear()} Ecoclean - Todos os direitos reservados.</p>
         </div>
       </footer>
     </div>
