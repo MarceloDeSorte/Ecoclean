@@ -7,8 +7,7 @@
   --bg-dark: #0d1f14;
   --text-dark: #2c3e50;
   --text-light: #555555;
-  --blue-main: #0d6efd; /* Tom de azul principal para as alterações */
-  --blue-hover: #0b5ed7; /* Tom de azul para o hover */
+  --blue-main: #0d6efd; /* Azul principal */
 }
 
 * {
@@ -50,8 +49,12 @@ h2 {
   color: #ffffff;
 }
 
-/* HEADER - Alterado para fundo azul e textos claros */
-.header {
+/* 1. HEADER (Menu Superior) - Forçado para Azul */
+header,
+.header,
+.navbar,
+nav {
+  background-color: var(--blue-main) !important;
   position: sticky;
   top: 0;
   z-index: 1000;
@@ -59,7 +62,6 @@ h2 {
   justify-content: space-between;
   align-items: center;
   padding: 0.8rem 2rem;
-  background-color: var(--blue-main);
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
 }
 
@@ -79,7 +81,7 @@ h2 {
 .brand-title {
   font-size: 1.3rem;
   font-weight: 800;
-  color: #ffffff;
+  color: #ffffff !important;
   letter-spacing: 1px;
 }
 
@@ -88,26 +90,30 @@ h2 {
   gap: 1.5rem;
 }
 
-.nav-menu a {
+.nav-menu a,
+header a,
+.navbar a {
   text-decoration: none;
-  color: #ffffff;
+  color: #ffffff !important;
   font-weight: 600;
   transition: color 0.3s;
 }
 
-.nav-menu a:hover {
-  color: #d0e2ff;
+.nav-menu a:hover,
+header a:hover,
+.navbar a:hover {
+  color: #d0e2ff !important;
 }
 
 .mobile-toggle {
   display: none;
   background: none;
   border: none;
-  color: #ffffff;
+  color: #ffffff !important;
   cursor: pointer;
 }
 
-/* HERO */
+/* HERO SECTION */
 .hero-section {
   background: linear-gradient(135deg, #1e5e2f 0%, #004d40 100%);
   color: #ffffff;
@@ -120,10 +126,10 @@ h2 {
   margin: 0 auto;
 }
 
-/* BADGE "Sustentabilidade & Saneamento" - Alterado fundo para azul */
+/* 2. BADGE "Sustentabilidade & Saneamento" - Fundo Azul */
 .badge {
-  background-color: var(--blue-main);
-  color: #ffffff;
+  background-color: var(--blue-main) !important;
+  color: #ffffff !important;
   padding: 0.4rem 1rem;
   border-radius: 20px;
   font-size: 0.85rem;
@@ -150,7 +156,7 @@ h2 {
   justify-content: center;
 }
 
-/* BOTÃO "Nossos Serviços" (btn-primary) - Alterado hover para azul */
+/* 3. BOTÃO "Nossos Serviços" - Azul ao passar o mouse */
 .btn-primary {
   background-color: var(--accent);
   color: var(--bg-dark);
@@ -164,8 +170,8 @@ h2 {
 }
 
 .btn-primary:hover {
-  background-color: var(--blue-main);
-  color: #ffffff;
+  background-color: var(--blue-main) !important;
+  color: #ffffff !important;
   transform: translateY(-2px);
 }
 
