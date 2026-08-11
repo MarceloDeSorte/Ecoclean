@@ -7,8 +7,8 @@
   --bg-dark: #0d1f14;
   --text-dark: #2c3e50;
   --text-light: #555555;
-  --ocean-blue: #0077be; /* Azul Oceano para detalhes/hover */
-  --header-blue-dark: #111c24; /* Azul escuro bem discreto e pouco visível */
+  --ocean-blue: #0077be; /* Azul Oceano para destaques/hover */
+  --cyan-soft-dark: #102229; /* Azul ciano discreto e pouco visível */
 }
 
 * {
@@ -55,7 +55,7 @@ h2 {
   color: #ffffff;
 }
 
-/* 1. HEADER - Azul escuro discreto / pouco visível */
+/* 1. HEADER / NAVBAR - Fundo Azul Ciano suave */
 header,
 .header,
 .navbar,
@@ -67,10 +67,10 @@ nav {
   justify-content: space-between;
   align-items: center;
   padding: 0.8rem 2rem;
-  background-color: var(--header-blue-dark) !important;
+  background-color: var(--cyan-soft-dark) !important;
   color: white;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(0, 150, 180, 0.15);
 }
 
 .logo-container {
@@ -101,7 +101,7 @@ nav {
 .header nav a,
 .nav-menu a,
 header a {
-  color: #e2e8f0 !important;
+  color: #e0f2f1 !important;
   margin-left: 1rem;
   text-decoration: none;
   font-weight: 600;
@@ -111,7 +111,7 @@ header a {
 .header nav a:hover,
 .nav-menu a:hover,
 header a:hover {
-  color: var(--ocean-blue) !important; /* Detalhe azul oceano no hover */
+  color: #80deea !important; /* Destaque ciano claro no hover */
 }
 
 .mobile-toggle {
@@ -120,6 +120,7 @@ header a:hover {
   border: none;
   color: #ffffff !important;
   cursor: pointer;
+  font-size: 1.5rem;
 }
 
 /* HERO SECTION */
@@ -353,10 +354,40 @@ footer,
   font-size: 0.85rem;
 }
 
-/* RESPONSIVO */
+/* RESPONSIVO & MENU MOBILE */
 @media (max-width: 768px) {
   .grid-2, .footer-content, .equipe-grid {
     flex-direction: column;
     grid-template-columns: 1fr;
+  }
+
+  .mobile-toggle {
+    display: block;
+  }
+
+  /* Força o menu a ficar ESCONDIDO por padrão no celular */
+  .nav-menu,
+  header nav {
+    display: none !important;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: var(--cyan-soft-dark) !important;
+    flex-direction: column;
+    padding: 1.5rem;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  }
+
+  .header nav a,
+  .nav-menu a {
+    margin: 0.8rem 0;
+    display: block;
+  }
+
+  /* Só exibe o menu quando tiver a classe active */
+  .nav-menu.active,
+  header nav.active {
+    display: flex !important;
   }
 }
