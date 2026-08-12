@@ -148,7 +148,7 @@ function App() {
 
       
 
-      {/* CONTATO */}
+   {/* CONTATO */}
       <section id="contato" className="section container">
         <div className="contact-wrapper">
           <div className="contact-info">
@@ -178,11 +178,16 @@ function App() {
             </ul>
           </div>
 
-          <form className="contact-form" onSubmit={(e) => e.preventDefault()}>
-            <input type="text" placeholder="Seu Nome" required />
-            <input type="email" placeholder="Seu E-mail" required />
-            <input type="text" placeholder="Assunto" required />
-            <textarea placeholder="Como podemos ajudar o seu projeto?" rows="5" required></textarea>
+          {/* Formulário alterado para enviar ao Formspree */}
+          <form 
+            className="contact-form" 
+            action="https://formspree.io/f/xgawyezw" 
+            method="POST"
+          >
+            <input type="text" name="nome" placeholder="Seu Nome" required />
+            <input type="email" name="_replyto" placeholder="Seu E-mail" required />
+            <input type="text" name="assunto" placeholder="Assunto" required />
+            <textarea name="mensagem" placeholder="Como podemos ajudar o seu projeto?" rows="5" required></textarea>
             <button type="submit" className="btn-primary">Enviar Mensagem</button>
           </form>
         </div>
