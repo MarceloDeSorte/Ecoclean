@@ -146,24 +146,7 @@ function App() {
         </div>
       </section>
 
-      {/* EQUIPE */}
-      <section id="equipe" className="section bg-dark text-white">
-        <div className="container text-center">
-          <h2>Liderança & Equipe</h2>
-          <p className="section-sub">Profissionais capacitados para transformar a gestão ambiental e de saneamento.</p>
-          
-          <div className="team-center">
-            <div className="team-card">
-              <div className="avatar-frame">
-                <img src={marceloImg} alt="Marcelo De Sorte" className="team-photo" />
-              </div>
-              <h3>Marcelo De Sorte</h3>
-              <span className="team-role">Financeiro</span>
-              <p>Responsável por assegurar a alocação eficiente dos recursos, controle de custos operacionais e viabilidade econômica dos projetos socioambientais e de saneamento da empresa.</p>
-            </div>
-          </div>
-        </div>
-      </section>
+      
 
       {/* CONTATO */}
       <section id="contato" className="section container">
