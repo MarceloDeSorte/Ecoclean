@@ -20,7 +20,6 @@ function App() {
           <a href="#sobre" onClick={() => setMenuOpen(false)}>Sobre</a>
           <a href="#visao" onClick={() => setMenuOpen(false)}>Visão & Missão</a>
           <a href="#servicos" onClick={() => setMenuOpen(false)}>Serviços</a>
-          <a href="#equipe" onClick={() => setMenuOpen(false)}>Equipe</a>
           <a href="#contato" onClick={() => setMenuOpen(false)}>Contato</a>
         </nav>
 
@@ -213,7 +212,7 @@ Na Ecoclean, acreditamos que o futuro das nossas cidades e comunidades depende d
               <li><a href="#sobre">Sobre Nossos Serviços</a></li>
               <li><a href="#visao">Visão & Missão</a></li>
               <li><a href="#servicos">Soluções Ambientais</a></li>
-              <li><a href="#equipe">Equipe</a></li>
+           
             </ul>
           </div>
 
